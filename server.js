@@ -8,9 +8,8 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: ['http://localhost:3000', 'http://127.0.0.1:3000', 'https://my-portfolio-ten-steel-9lpt0fu4j7.vercel.app/'],
+  origin: "*", // Allow all origins (you can restrict this in production)
   methods: ['GET', 'POST'],
-  credentials: true
 }));
 app.use(express.json());
 
